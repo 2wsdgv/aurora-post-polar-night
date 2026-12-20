@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Post: Polar Night Run</title>
+<meta name="description" content="A polar-night mail flight game: drop parcels to eight lit stations under the aurora and land home on the ice before deep night.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #050b18;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game {
+    display: block;
+    cursor: crosshair;
+  }
+  .fallback {
+    color: #d9ecff;
+    padding: 2rem;
+    max-width: 36rem;
+    margin: 4rem auto;
+    line-height: 1.55;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Aurora Post: Polar Night Run game canvas"></canvas>
+<noscript>
+  <div class="fallback">
+    <h1>Aurora Post: Polar Night Run</h1>
+    <p>This flight game needs JavaScript. Enable it, then fly the polar-night
+    mail run: eight stations, one ski plane, and the aurora for a runway light.</p>
+  </div>
+</noscript>
+<script src="src/world.js"></script>
+<script src="src/logic.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
